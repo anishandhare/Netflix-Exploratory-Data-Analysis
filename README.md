@@ -91,13 +91,6 @@ Install the required libraries:
 pip install pandas numpy matplotlib seaborn jupyter
 ```
 
-## 📁 Dataset
-
-Dataset: Netflix Movies and TV Shows
-
-Source: Kaggle
-
-https://www.kaggle.com/datasets/shivamb/netflix-shows
 
 ## 👨‍💻 Author
 
